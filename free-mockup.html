@@ -68,12 +68,14 @@
 
           <div class="form-card">
             <h2 style="font-size:1.25rem;margin-bottom:1.25rem">Tell me about your business</h2>
-            <form name="free-mockup" method="POST" action="/thanks" data-netlify="true" data-netlify-honeypot="bot-field" data-enhance>
-              <input type="hidden" name="form-name" value="free-mockup">
+            <form name="free-mockup" method="POST" action="https://api.web3forms.com/submit" data-enhance>
+              <input type="hidden" name="access_key" value="1a9ebf03-ffc7-4a3f-8269-a8688cc13677">
+              <input type="hidden" name="subject" value="New free mockup request">
+              <input type="hidden" name="redirect" value="https://keystone-digital.co.uk/thanks.html">
               <input type="hidden" name="source" value="direct">
               <p class="hp-field" aria-hidden="true">
                 <label for="fm-bot">Leave this field empty</label>
-                <input id="fm-bot" name="bot-field" type="text" tabindex="-1" autocomplete="off">
+                <input id="fm-bot" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off">
               </p>
               <div class="field">
                 <label for="fm-name">Your name</label>
